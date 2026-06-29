@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi 👋, I'm Nitin Rajput
 
-<!--
-**nitinrajpu354-commits/nitinrajpu354-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🌱 Currently learning JavaScript
+- 💻 Interested in Frontend Development
+- 🎯 Goal: Become a Full Stack Developer
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Advanced JavaScript
+- DOM Manipulation
+- React (soon)
+
+## 📫 Connect with Me
+- LinkedIn: www.linkedin.com/in/nitin-rajput-0b268438a
