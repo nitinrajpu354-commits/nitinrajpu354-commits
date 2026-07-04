@@ -1,4 +1,4 @@
-# Hi 👋, I'm Nitin Rajput
+# Hi 👋, I'm Nitin
 
 ## 🚀 About Me
 - 🌱 Currently learning JavaScript
