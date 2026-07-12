@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on: Frontend web development projects using HTML, CSS, and JavaScript.<br>👯 I'm looking to collaborate on: Beginner-friendly web development and open-source projects.<br>🤝 I'm looking for help with: Improving my JavaScript skills and learning React.<br>🌱 I'm currently learning: JavaScript (ES6+), DOM Manipulation, Git & GitHub.<br>💬 Ask me about: HTML, CSS, JavaScript, Git, and GitHub.<br>⚡ Fun fact: I enjoy turning UI designs into responsive websites and learning something new every day.
+🔭 currently working on: Frontend web development projects using HTML, CSS, and JavaScript.<br>👯 looking to collaborate on: Beginner-friendly web development and open-source projects.<br>🤝 looking for help with: Improving my JavaScript skills and learning React.<br>🌱 currently learning: JavaScript (ES6+), DOM Manipulation, Git & GitHub.<br>💬 Ask me about: HTML, CSS, JavaScript, Git, and GitHub.<br>⚡ Fun fact: I get excited when my code works on the first try (which is rare 😅).
 
 
 ## 🌐 Socials:
